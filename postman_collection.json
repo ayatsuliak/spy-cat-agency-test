@@ -1,0 +1,32 @@
+{
+  "info": {
+    "name": "SpyCatAgency",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create Cat",
+      "request": {
+        "method": "POST",
+        "header": [{"key":"Content-Type","value":"application/json"}],
+        "body": {
+          "mode":"raw",
+          "raw": "{\n  \"name\": \"Mittens\",\n  \"years_experience\": 3,\n  \"breed\": \"Siamese\",\n  \"salary\": 1000\n}"
+        },
+        "url": {"raw":"http://127.0.0.1:8000/cats/","protocol":"http","host":["127.0.0.1"],"port":"8000","path":["cats",""]}
+      }
+    },
+    {
+      "name": "Create Mission",
+      "request": {
+        "method": "POST",
+        "header": [{"key":"Content-Type","value":"application/json"}],
+        "body": {
+          "mode":"raw",
+          "raw": "{\n  \"name\": \"Observe Bakery\",\n  \"targets\": [\n    {\"name\":\"Target1\",\"country\":\"UK\",\"notes\":\"initial\",\"completed\":false}\n  ]\n}"
+        },
+        "url": {"raw":"http://127.0.0.1:8000/missions/","protocol":"http","host":["127.0.0.1"],"port":"8000","path":["missions",""]}
+      }
+    }
+  ]
+}
